@@ -101,4 +101,4 @@ Now is a good time to carefully read it and to follow the instructions provided 
 
 
 
-You may ask questions on [piazza](https://piazza.com/class/k71zixwdb8t11c).
+You may ask questions on [piazza](https://piazza.com/class/kkzbow4lvwx2uc).
