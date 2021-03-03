@@ -8,12 +8,14 @@ Assignments should be submitted through the [Submission System](http://submit.cs
 
 ### Personal Info Form
 
-For the sake of fluent grading of your assignment, we require every student in the course to fill 
-in a short [personal info form](https://forms.gle/ornZe2XJBN1Ey7PD6). 
-This will help us match your submitted assignments (using your submit user) with your name and ID, 
-track participants from an email threads, etc. 
+In order to allow grading of your assignments, we need to map your submit user to your personal information (ID, name, etc.).
+Check in this [file](https://docs.google.com/spreadsheets/d/1zyWTNI7h5aiUtrmYSyP7kXO6xjpTtKEuRhc7z4GMEis/edit#gid=0)
+if your ID is mapped to your submit user. 
+The column `identifier` corresponds to the first letter of your submit user + the last 6 digits of your ID.
+If your corresponding record starts with a capitalized F, please fill in a short [personal info form](https://forms.gle/ornZe2XJBN1Ey7PD6). 
 
-**Please Fill the form now before proceeding.**      
+
+**Please fill the form now before proceeding, otherwise your assignments couldn't be graded.**      
 
 ## Working Environment Guide
 
