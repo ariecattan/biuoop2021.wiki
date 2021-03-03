@@ -76,8 +76,10 @@ In the `build.xml` we will provide for each assignment, you will also have:
  * a `clean` target for cleaning up the binaries you have compiled. 
  Please use it before you zip your assignment's root directory - you should not submit any `.class` files.
  * a `check` target - this is for your convenience. 
- If you copy our provided `checkstyle-5.7-all.jar` and `biuoop.xml` to your root directory, 
- `ant check` will run the checkstyle on all the `.java` files under `src` (and recursively its subdirectories, if any). 
+ 
+ For Windows and Linux only: if you copy our provided `checkstyle-5.7-all.jar` and `biuoop.xml` to your root directory, 
+ `ant check` will run the checkstyle on all the `.java` files under `src` (and recursively its subdirectories, if any).
+ For Mac users, please run the checkstyle using the command line, as described in [[CodingStyle]] 
 
 You should download the `build.xml` file we will provide in the assignment, and include it 
 without changes in the zip directory you submit. 
