@@ -49,5 +49,7 @@ Apache Ant(TM) version 1.10.9 compiled on September 27 2020
 
 Common Java IDEs, such as IntelliJ and Eclipse, support the usage of Ant.
 You can copy the `build.xml` (that we will provide you) into your project directory 
-and then edit your build configuration so that it uses Ant targets specified there.   
-Search the web for a guide if you wish.
+and then edit your build configuration so that it uses Ant targets specified there.
+
+For integration with IntelliJ, see Ayal Klein's [video](https://www.youtube.com/watch?v=WNHGXAygwZw&feature=youtu.be) 
+in hebrew.
