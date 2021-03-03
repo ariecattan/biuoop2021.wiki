@@ -20,13 +20,13 @@ track participants from an email threads, etc.
 We have prepared a detailed [technical guide](https://docs.google.com/document/d/1L5ryhn8VO73n19YRb6iNMXXYl0vDo0m84YIN3_Rd3Ao/edit?usp=sharing) 
 with general things you should probably know, especially when working from Windows. Have a look.
 
-### Install Java
+## Install Java
 
 Install the Java Development Kit (JDK). 
 This year, we will use the most recent Java version, which is Java 15.
 Download the installation file from [here](https://www.oracle.com/java/technologies/javase-jdk15-downloads.html) and run it.
 
-### Make sure that your installation is working
+## Make sure that your installation is working
 
 Open up a terminal window, and issue the following commands:
 
@@ -84,7 +84,7 @@ Hi
 ```
 
 
-### Install Ant 
+## Install Ant 
 
 Please follow [[Installing Ant]] for installing ant on your computer. 
 
