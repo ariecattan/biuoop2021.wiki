@@ -12,7 +12,7 @@ In order to allow grading of your assignments, we need to map your submit user t
 Check in this [file](https://docs.google.com/spreadsheets/d/1zyWTNI7h5aiUtrmYSyP7kXO6xjpTtKEuRhc7z4GMEis/edit#gid=0)
 if your ID is mapped to your submit user. 
 The column `identifier` corresponds to the first letter of your submit user + the last 6 digits of your ID.
-If your corresponding record starts with a capitalized F, please fill in a short [personal info form](https://forms.gle/ornZe2XJBN1Ey7PD6). 
+If your corresponding record starts with a capitalized F or if your ID is missing, please fill in a short [personal info form](https://forms.gle/ornZe2XJBN1Ey7PD6). 
 
 
 **Please fill the form now before proceeding, otherwise your assignments couldn't be graded.**      
