@@ -1,12 +1,12 @@
-Your assignment includes three main classes:
-* SumDiv.java
-* Fermat.java
-* Str.java
+* Your assignment includes three main classes:
+> * SumDiv.java
+> * Fermat.java
+> * Str.java
 
 	
-Please submit the files no later then 14/03/2021 at 23:59.
-Algorithm efficiency will not be checked in this assignment.
-Reminder: Follow the Submission-Instructions.
+* Please submit the files no later then 14/03/2021 at 23:59.
+* Algorithm efficiency will not be checked in this assignment.
+* Reminder: Follow the  [[Submission Instructions]].
 
 
 
@@ -16,11 +16,11 @@ Write the class
 
 `public class SumDiv`
 
-Which receives 3 positive Integers (a,b,c) as an arguments and prints out the sum of all the numbers between 1 to 'a' that devide by 'b' or 'c', And the sum of all this numbers.
+Which receives 3 positive Integers 'a,b,c' as arguments and prints out the numbers between 1 and 'a' (including “a” itself) that is divisible by `b` or `c`.and the sum of all this numbers.
 
 Example:
 
-Input:a=6, b=3, c=4 .
+Input:6 3 4 .
 
  Output:
 3
@@ -31,9 +31,11 @@ Input:a=6, b=3, c=4 .
 
 
 
-If the input arguments is invalid or there is not 3 argumens, the program should print “Invalid input”.
+If the arguments are invalid or there less or more than 3 arguments, the program should print “Invalid input”.
+
 Please notice:
 * You can assume the inputs will be numbers.
+
 
 ## Task 2
 [Background](https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A9%D7%A4%D7%98_%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F_%D7%A9%D7%9C_%D7%A4%D7%A8%D7%9E%D7%94)
@@ -42,12 +44,11 @@ Write the class:
 
 `public class Fermat`
 
-which receives 2 positive Integers as arguments: n,range.
+which receives 2 positive Integers as arguments: n, range
 
-The program should print all the Pythagorean equation an + bn = cn
-That a,b,c is between [1,range] sorted primary by 'a' secondary by 'b'.
+The program should print all “a,b,c” for which the Pythagorean equation a^n + b^n = c^n  is respected, s.t `a`, `b` and `c` are between 1 and range (the second argument). 
 
-If no Pythagorean equation is found ,print "no".
+If no Pythagorean equation is found, print "no"
 
 If the input has less than 2 values or if one of the values is not positive, the program must print “Invalid input”.
 
@@ -55,9 +56,9 @@ Please notice:
 * You can assume the inputs will be numbers.
 
 Examples: 
-Input: n=2 , range = 20.
+Input: 2 20.
 
-output:
+Output:
 3,4,5
 
 5,12,13
@@ -68,9 +69,9 @@ output:
 
 9,12,15
 
-Input: n=3 , range =20 
+Input: 3 20 
 
-Output: "no"
+Output: no
 
 
 ## Task 3
