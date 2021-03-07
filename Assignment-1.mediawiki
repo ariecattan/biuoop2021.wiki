@@ -1,0 +1,79 @@
+Assignment 1
+
+•	Your assignment includes three main classes:
+o	SumDiv.java
+o	Fermat.java
+o	Str.java
+•	Please submit the files no later then 14/03/2021 at 23:59.
+•	Algorithm efficiency will not be checked in this assignment.
+•	Reminder: Follow the Submission-Instructions.
+Task 1
+Write the class
+public class SumDiv
+Which receives 3 positive Integers (a,b,c) as an arguments and prints out the sum of all the numbers between 1 to a that devide by b or c. 
+And the sum of all this numbers.
+For example we can use a=6, b=3, c=4 . The numbers between 1 and 6 are: 
+3,4 and their sum is 7
+If the input arguments is invalid or there is not 3 argumens, the program should print “Invalid input”.
+Please notice:
+•	You can assume the inputs will be numbers.
+Task 2
+Background: https://he.wikipedia.org/wiki/%D7%94%D7%9E%D7%A9%D7%A4%D7%98_%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F_%D7%A9%D7%9C_%D7%A4%D7%A8%D7%9E%D7%94
+Write the class:
+public class Fermat
+which receives 2 positive Integers as arguments: n,range
+The program should print all the Pythagorean equation an + bn = cn
+That a,b,c is between [1,range] sorted primary by a secondary by b
+If no Pythagorean equation is found ,print "no"
+If the input has less than 2 values or if one of the values is not positive, the program must print “Invalid input”.
+You can assume the inputs will be numbers.
+For example: n=2 , range = 20
+The output is:
+3,4,5
+5,12,13
+6,8,10
+8,15,17
+9,12,15
+if n=3,range =20
+The output is "no"
+
+Task 3
+Write the class
+public class Str
+which receives a string and number of words that seperatted by "," (the words are separated by "_") 
+The program should print two groups of words: first the words in which the word start with the string , and then the words in which the string appears.
+Each group of words should be printed in the order that they were recieved.
+If the input is not valid , the program should print out: 'Invalid input'
+
+
+
+Examples:
+**Input : at,i_am_good_at_maths_I_am_not_so_good_at_biology
+And print:
+at
+at
+maths
+**input: a,We_play_soccer_and_basketball_every_Saturday
+Output:
+and
+play
+basketball
+Saturday 
+**input: an,We_play_soccer_and_basketball_every_Saturday
+Output:
+and
+
+Helpful tips:
+•	Inside your main function, you receive the command line arguments as an array of Strings: public static void main(String[] args)
+•	Check string length - str.length()
+•	Check the array size - arr.length
+•	Get element from array by index - arr.index
+•	Get char from string by index - str.charAt(index)
+build.xml file
+Download our provided build.xml and put it under the main directory of your assignment (in the same directory where you have a src subdirectory).
+Running Your Tasks
+In order to compile and run your project, open the command prompt, navigate to the assignment directory, and type the desired ant commands:
+>> ant compile
+>> ant -Dargs="henry is thinking on muffins f" run3 
+The last command will run target run3 (corresponding to "Task 3"), and pass in "henry is thinking on muffins f" as command line arguments.
+
