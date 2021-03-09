@@ -4,7 +4,7 @@
 > * Str.java
 
 	
-* Please submit the files no later then 16/03/2021 at 23:59.
+* Please submit the files no later than 16/03/2021 at 23:59.
 * Algorithm efficiency will not be checked in this assignment.
 * Reminder: Follow the  [[Submission Instructions]].
 
@@ -16,7 +16,7 @@ Write the class
 
 `public class SumDiv`
 
-Which receives 3 positive Integers 'a,b,c' as arguments and prints out the numbers between 1 and 'a' (including “a” itself) that is divisible by `b` or `c`.and the sum of all this numbers.
+Which receives 3 positive Integers 'a,b,c' as arguments and prints out the numbers between 1 and 'a' (including “a” itself) that is divisible by `b` or `c`. and the sum of all these numbers.
 
 Example:
 
@@ -150,4 +150,4 @@ In order to compile and run your project, open the command prompt, navigate to t
  
  `>> ant -Dargs="at i_am_good_at_maths_I_am_not_so_good_at_biology" run3`
  
-The last command will run target run3 (corresponding to "Task 3"), and pass in "an,We_play_soccer_and_basketball_every_Saturday" as command line arguments.
+The last command will run target run3 (corresponding to "Task 3"), and pass in "at i_am_good_at_maths_I_am_not_so_good_at_biology" as command line arguments.
