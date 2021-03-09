@@ -142,7 +142,7 @@ and
 
 **build.xml file**
 
-Download our provided [build.xml](data/build.xml) and put it under the main directory of your assignment (in the same directory where you have a src subdirectory).
+Download our provided build.xml and put it under the main directory of your assignment (in the same directory where you have a src subdirectory).
 
 **Running Your Tasks**
 
