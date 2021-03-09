@@ -152,6 +152,7 @@ In order to compile and run your project, open the command prompt, navigate to t
  
  `>> ant -Dargs="at i_am_good_at_maths_I_am_not_so_good_at_biology" run3`
  
-The last command will run target run3 (corresponding to "Task 3"), and pass in "at i_am_good_at_maths_I_am_not_so_good_at_biology" 
+The last command will run target run3 (corresponding to "Task 3"), and pass in 
 
+"at i_am_good_at_maths_I_am_not_so_good_at_biology" 
 as command line arguments.
