@@ -4,7 +4,7 @@
 > * Str.java
 
 	
-* Please submit the files no later then 14/03/2021 at 23:59.
+* Please submit the files no later then 16/03/2021 at 23:59.
 * Algorithm efficiency will not be checked in this assignment.
 * Reminder: Follow the  [[Submission Instructions]].
 
