@@ -92,6 +92,7 @@ ant, since this is how graders will check your work.
 We should be able to run the following commands (on unix) to run your code:
 ```bash
 unzip ass1.zip
+cd ass1
 ant compile
 ant run
 ```
