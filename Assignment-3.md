@@ -1,4 +1,4 @@
-Due Date: 23:59, May 6, 2020.
+Due Date: 23:59, April 27, 2021.
 
 # Collision Detection, Paddle and Blocks
 
@@ -95,8 +95,8 @@ public class Rectangle {
    public Point getUpperLeft();
 }
 ```
-In the intersectionPoints method you need to return a List. Some of you will cover Lists in the next recitation. 
-For now please see further explanation after the definition of CollisionInfo class below. 
+In the intersectionPoints method you need to return a List.  
+ 
 
 In addition, add the following method to `Line`:
 
@@ -191,27 +191,6 @@ public class CollisionInfo {
 }
 ```
 
-Since the GameEnvironment class has an addCollidable method, a simple array is not a good choice for storing the collidables. 
-Instead, we need some construction similar to an array, that can also be extended. 
-For this we will use an ArrayList. An ArrayList is an example of a Collection - in the next recitation we will cover
-Collections in Java, and explain a lot more, including the details of the syntax we now ask you to use as given.  
-Create your ArrayList of collidables like this:
-```java
-List<Collidable> collidables = new ArrayList<Collidable>();
-```
-This defines collidables to be a reference to a List whose elements are of type Collidable. A List is an interface, and one of the classes implementing it is ArrayList. We create a new ArrayList whose elements type is also Collidable (as they should, to match collidables type), and make collidables point to it. 
-
-Add a new collidable, c, to the collidables list using:
-```java
-collidables.add(c);
-```
-You can traverse the elements (collidables in our case) in your list using a for-each loop like the following:
-```java
-...
-for (Collidable c : collidables)
-    r=c.getCollisionRectangle();
-	...
-```
 
 Finally, the Ball object should change such that its movement will be guided by
 the obstacles in the game environment:
@@ -473,8 +452,9 @@ On the other hand, don't submit classes unrelated to this assignment such as `Mu
 
 * All the interfaces, classes, methods need to be implemented without changing the name or the signature of the method.
 * You are allowed to add fields, methods, classes, interfaces to your project.
-* You are allowed to use all the packages of the standard Java library.
+* You are allowed to use all the packages of the standard Java library except the `java.awt.geom.Line2D` class.
 * You are not allowed to use the function `instanceof`.
+
 
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
