@@ -61,7 +61,7 @@ So, when we say "class X should implement interface Y", you can think of it as s
 
 ## biuoop
 
-We remind you that the `biuoop` package and documentation are available [here](http://planet.cs.biu.ac.il/~kleinay/biuoop-1.4-doc/)
+We remind you that the `biuoop` package and documentation are available [here](https://u.cs.biu.ac.il/~kleinay/biuoop-1.4-doc/)
 
 ## Part 1 -- Collision Detection
 
