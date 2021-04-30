@@ -166,7 +166,7 @@ and the drawing is displayed on the screen.
 `Sleeper` is also a part of the `biuoop` package. 
 This object allows us to halt the program execution for a specified number of milliseconds.
 
-For further details, see [the documentation for the biuoop package](http://planet.cs.biu.ac.il/~kleinay/biuoop-1.4-doc/).
+For further details, see [the documentation for the biuoop package](https://u.cs.biu.ac.il/~kleinay/biuoop-1.4-doc/).
 > **Note**: This documentation is generated using JavaDoc. 
 
 ### Your Task
