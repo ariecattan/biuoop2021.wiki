@@ -30,9 +30,9 @@ The unary expressions are:
 
 The binary expressions are:
 
-* `Or(x,y)` indicating the "or" of `x` and `y`
-* `And(x,y)` indicating the "and" of `x` and `y`
-* `Xor(x,y)` indicating the "xor" of `x` and `y`.
+* `Or(x,y)` indicating the "or" of `x, y`.
+* `And(x,y)` indicating the "and" of `x, y`.
+* `Xor(x,y)` indicating the "xor" of `x, y`.
 
 We also have a `Val(F)` expression indicating the logical value "False".
 
