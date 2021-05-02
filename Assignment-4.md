@@ -103,7 +103,7 @@ Once we have an expression, we would like to be able to:
    In the first `assign` the variable `y` was assigned the Expression `(x & y) ^ T`, while in the
    second `assign` the variable `x` was assigned the Expression `False`.
 
-* **Evaluate its truth value for a given variable assignment to truth values:** (this example uses a [mapping](Map))
+* **Evaluate its value for a given variable assignment to values:** (this example uses a [mapping](Map))
    ```java
    Map<String, Boolean> assignment = new TreeMap<>();
    assignment.put("x", true);
