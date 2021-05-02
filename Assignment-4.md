@@ -274,23 +274,32 @@ You need to support the following simplifications:
 * x & 0 = 0
 * x & x = x
 
+
 * x | 1 = 1
 * x | 0 = x
 * x | x = x
 
+
+* x ^ 1 = ~(x)
+* x ^ 0 = x
 * x ^ x = 0
+
 
 * x ↑ 1 = ~(x)
 * x ↑ 0 = 1
 * x ↑ x = ~(x)
 
+
 * x ↓ 1 = 0
 * x ↓ 0 = ~(x)
 * x ↓ x = ~(x)
 
+
 * x # x = 1
 
+
 * (x) = x
+
 
 * an expression without variables evaluates to its result. `((T&T)|F)^T => F`.
 
