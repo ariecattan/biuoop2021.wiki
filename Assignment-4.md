@@ -36,7 +36,7 @@ The binary expressions are:
 
 We also have a `Val(F)` expression indicating the logical value "False".
 
-Assuming we represent each of the atomic expressions as a Class of the same name that take its arguments in the constructor, we can create the expression above
+Assuming we represent each of the atomic expressions as a Class of the same name that takes its arguments in the constructor, we can create the expression above
 in java using:
 
 ```java
