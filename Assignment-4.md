@@ -316,6 +316,6 @@ Each printing should be performed on its own line, do not add extra text, and do
 
 **String representation rules**
 * Truth values are a single capital letter: `T`, `F`
-* Spaces and parenthesis in Binary &,|,^,↑,↓,#: `(x & y)`, `(x | y)`, `(x ^ y)`, `(x ↑ y)`, `(x ↓ y)`, `(x # y)`
+* Spaces and parenthesis in the binary expressions &, |, ^, ↑, ↓, #: `(x & y)`, `(x | y)`, `(x ^ y)`, `(x ↑ y)`, `(x ↓ y)`, `(x # y)`
 * Parenthesis (but no spaces) in ~: `~(x)` (and have double parenthesis if they come from the inner expression)
 
