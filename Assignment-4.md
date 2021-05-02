@@ -62,7 +62,7 @@ Note that all the nodes in the tree are expressions (according to the `Expressio
 
 ![expression tree](images/etree.svg)
 
-Similarly, we could represent `(x And y) Xor True` as:
+Similarly, we could represent `(x & y) ^ T` as:
 
 ```java
 Expression e2 = new Xor(new And(new Var("x"), new Var("y")), new Val(true));
