@@ -34,6 +34,8 @@ The binary expressions are:
 * `And(x,y)` indicating the "and" of `x, y`.
 * `Xor(x,y)` indicating the "xor" of `x, y`.
 
+- This link might be helpful: [Wikipedia page for Boolean operations in Hebrew](https://he.wikipedia.org/wiki/%D7%A4%D7%A2%D7%95%D7%9C%D7%94_%D7%91%D7%95%D7%9C%D7%99%D7%90%D7%A0%D7%99%D7%AA)
+
 We also have a `Val(F)` expression indicating the logical value "False".
 
 Assuming we represent each of the atomic expressions as a Class of the same name that takes its arguments in the constructor, we can create the expression above
@@ -164,7 +166,8 @@ The string representations are as follows:
 Note the use of the special symbols for Nand and Nor:
 * Nand: ↑ (alt + 24)
 * Nor: ↓ (alt + 25)
-you have to use the exact same symbols, since the assignment will be checked with an automatic test as well.
+
+You have to use the exact same symbols, since the assignment will be checked with an automatic test as well.
 
 `Val` should have a constructor accepting a `Boolean`.
 `Var` should have a constructor accepting a `String`.
