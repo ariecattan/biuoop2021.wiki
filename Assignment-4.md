@@ -75,7 +75,7 @@ Once we have an expression, we would like to be able to:
    String s = e2.toString();
    System.out.println(s);
    ```
-   Should print ```((x & y)^T)```
+   Should print ```((x & y) ^ T)```
 
 * **Ask about the variables in the expression:** (this example uses [generics](Generics))
    ```java
