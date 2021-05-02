@@ -56,7 +56,7 @@ Expression e = new Not(
 
 The tree is given below:
 
-![expression tree](images/tree.svg)
+![expression tree](images/tree.png)
 
 Note that all the nodes in the tree are expressions (according to the `Expression` interface):
 
