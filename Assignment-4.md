@@ -90,7 +90,7 @@ Once we have an expression, we would like to be able to:
    y
    ```
 
-* **Assign truth values to variables:**
+* **Assign values to variables:**
    ```java
    Expression e3 = e2.assign("y", e2);
    System.out.println(e3);
