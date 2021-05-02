@@ -7,7 +7,7 @@ for specific variable assignments, convert them, and simplify the results.
 
 In doing so we will work in a recursive framework, see some more examples of
 polymorphism, and practice the use of inheritance and class hierarchies for
-sharing of common code.
+sharing common code.
 
 We supply this [build.xml](code/ass4/build.xml) for the assignment.
 
