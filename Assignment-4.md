@@ -301,7 +301,7 @@ You need to support the following simplifications:
 * (x) = x
 
 
-* an expression without variables evaluates to its result. `((T&T)|F)^T => F`.
+* an expression without variables evaluates to its result. `((T & T) | F) ^ T => F`.
 
 Note that X here stands for **any** expression, not just a variable.
 
