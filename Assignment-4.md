@@ -26,7 +26,7 @@ Note that this somewhat complicated expression is composed of atomic expressions
 The unary expressions are:
 
 * `Var("x")` indicating that `x` is a variable.
-* `Not(x)` indicating the negation of the truth value of x.
+* `Not(x)` indicating the negation of the value of x.
 
 The binary expressions are:
 
