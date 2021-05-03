@@ -7,7 +7,7 @@ for specific variable assignments, convert them, and simplify the results.
 
 In doing so we will work in a recursive framework, see some more examples of
 polymorphism, and practice the use of inheritance and class hierarchies for
-sharing of common code.
+sharing common code.
 
 We supply this [build.xml](code/ass4/build.xml) for the assignment.
 
@@ -26,17 +26,19 @@ Note that this somewhat complicated expression is composed of atomic expressions
 The unary expressions are:
 
 * `Var("x")` indicating that `x` is a variable.
-* `Not(x)` indicating the negation of the truth value of x.
+* `Not(x)` indicating the negation of the value of x.
 
 The binary expressions are:
 
-* `Or(x,y)` indicating the "or" of `x` and `y`
-* `And(x,y)` indicating the "and" of `x` and `y`
-* `Xor(x,y)` indicating the "xor" of `x` and `y`.
+* `Or(x,y)` indicating the "or" of `x, y`.
+* `And(x,y)` indicating the "and" of `x, y`.
+* `Xor(x,y)` indicating the "xor" of `x, y`.
+
+- This link might be helpful: [Wikipedia page for Boolean operations in Hebrew](https://he.wikipedia.org/wiki/%D7%A4%D7%A2%D7%95%D7%9C%D7%94_%D7%91%D7%95%D7%9C%D7%99%D7%90%D7%A0%D7%99%D7%AA)
 
 We also have a `Val(F)` expression indicating the logical value "False".
 
-Assuming we represent each of the atomic expressions as a Class of the same name that take its arguments in the constructor, we can create the expression above
+Assuming we represent each of the atomic expressions as a Class of the same name that takes its arguments in the constructor, we can create the expression above
 in java using:
 
 ```java
@@ -62,7 +64,7 @@ Note that all the nodes in the tree are expressions (according to the `Expressio
 
 ![expression tree](images/etree.svg)
 
-Similarly, we could represent `(x And y) Xor True` as:
+Similarly, we could represent `(x & y) ^ T` as:
 
 ```java
 Expression e2 = new Xor(new And(new Var("x"), new Var("y")), new Val(true));
@@ -75,7 +77,7 @@ Once we have an expression, we would like to be able to:
    String s = e2.toString();
    System.out.println(s);
    ```
-   Should print ```((x & y)^T)```
+   Should print ```((x & y) ^ T)```
 
 * **Ask about the variables in the expression:** (this example uses [generics](Generics))
    ```java
@@ -90,7 +92,7 @@ Once we have an expression, we would like to be able to:
    y
    ```
 
-* **Assign truth values to variables:**
+* **Assign values to variables:**
    ```java
    Expression e3 = e2.assign("y", e2);
    System.out.println(e3);
@@ -103,7 +105,7 @@ Once we have an expression, we would like to be able to:
    In the first `assign` the variable `y` was assigned the Expression `(x & y) ^ T`, while in the
    second `assign` the variable `x` was assigned the Expression `False`.
 
-* **Evaluate its truth value for a given variable assignment to truth values:** (this example uses a [mapping](Map))
+* **Evaluate its value for a given variable assignment to values:** (this example uses a [mapping](Map))
    ```java
    Map<String, Boolean> assignment = new TreeMap<>();
    assignment.put("x", true);
@@ -164,7 +166,8 @@ The string representations are as follows:
 Note the use of the special symbols for Nand and Nor:
 * Nand: ↑ (alt + 24)
 * Nor: ↓ (alt + 25)
-you have to use the exact same symbols, since the assignment will be checked with an automatic test as well.
+
+You have to use the exact same symbols, since the assignment will be checked with an automatic test as well.
 
 `Val` should have a constructor accepting a `Boolean`.
 `Var` should have a constructor accepting a `String`.
@@ -256,10 +259,10 @@ Example usage:
 Expression e = new Xor(new And(new Var("x"), new Val(false)), new Or(new Var("y"), new Val(false)));
 System.out.println(e);
 // the result is:
-// ((x & F) ^ (y | F))
+// ((x & x) ^ (y | F))
 System.out.println(e.simplify());
 // the result is:
-(F ^ y)
+// (x ^ y)
 
 
 ```
@@ -270,26 +273,22 @@ You need to support the following simplifications:
 * x & 1 = x
 * x & 0 = 0
 * x & x = x
-
 * x | 1 = 1
 * x | 0 = x
 * x | x = x
-
+* x ^ 1 = ~(x)
+* x ^ 0 = x
 * x ^ x = 0
-
 * x ↑ 1 = ~(x)
 * x ↑ 0 = 1
 * x ↑ x = ~(x)
-
 * x ↓ 1 = 0
 * x ↓ 0 = ~(x)
 * x ↓ x = ~(x)
-
 * x # x = 1
-
 * (x) = x
 
-* an expression without variables evaluates to its result. `((T&T)|F)^T => F`.
+* an expression without variables evaluates to its result. `((T & T) | F) ^ T => F`.
 
 Note that X here stands for **any** expression, not just a variable.
 
