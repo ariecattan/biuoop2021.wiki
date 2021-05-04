@@ -150,7 +150,7 @@ public interface Expression {
 ```
 
 You should write following classes, each of them corresponding to an atomic expression, and each of them should implement the Expression interface.
-* `Val`, `Var` -- representing numbers and variables.
+* `Val`, `Var` -- representing truth values and variables.
 * Unary expressions: `Not`.
 * Binary expressions: `And`, `Or`, `Xor`, `Nand`, `Nor`, `Xnor`.
 
