@@ -286,7 +286,6 @@ You need to support the following simplifications:
 * x ↓ 0 = ~(x)
 * x ↓ x = ~(x)
 * x # x = 1
-* (x) = x
 
 * an expression without variables evaluates to its result. `((T & T) | F) ^ T => F`.
 
