@@ -303,7 +303,7 @@ Your code should include at least the following classes, interfaces and abstract
 You should also include a class called `ExpressionsTest` including a `main` method that
 will:
 
-1. Create an expression with at list three variables.
+1. Create an expression with at least three variables.
 2. Print the expression.
 3. Print the value of the expression with an assignment to every variable. 
 4. Print the Nandified version of the expression.
