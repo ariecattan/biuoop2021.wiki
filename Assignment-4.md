@@ -97,7 +97,7 @@ Once we have an expression, we would like to be able to:
    Expression e3 = e2.assign("y", e2);
    System.out.println(e3);
    // ((x & ((x & y) ^ T)) ^ T)
-   e3 = e3.assign("x", new Val(false))
+   e3 = e3.assign("x", new Val(false));
    System.out.println(e3);
    // ((F & ((F & y) ^ T)) ^ T)
    ```
