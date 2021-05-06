@@ -259,7 +259,7 @@ Example usage:
 Expression e = new Xor(new And(new Var("x"), new Val(false)), new Or(new Var("y"), new Val(false)));
 System.out.println(e);
 // the result is:
-// ((x & x) ^ (y | F))
+// ((x & F) ^ (y | F))
 System.out.println(e.simplify());
 // the result is:
 // (x ^ y)
