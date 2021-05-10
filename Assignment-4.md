@@ -9,8 +9,6 @@ In doing so we will work in a recursive framework, see some more examples of
 polymorphism, and practice the use of inheritance and class hierarchies for
 sharing common code.
 
-We supply this [build.xml](code/ass4/build.xml) for the assignment.
-
 ## Part 1 -- Logical Expressions
 
 ### Introduction:
