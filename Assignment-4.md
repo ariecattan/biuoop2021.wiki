@@ -9,8 +9,6 @@ In doing so we will work in a recursive framework, see some more examples of
 polymorphism, and practice the use of inheritance and class hierarchies for
 sharing common code.
 
-We supply this [build.xml](code/ass4/build.xml) for the assignment.
-
 ## Part 1 -- Logical Expressions
 
 ### Introduction:
@@ -97,7 +95,7 @@ Once we have an expression, we would like to be able to:
    Expression e3 = e2.assign("y", e2);
    System.out.println(e3);
    // ((x & ((x & y) ^ T)) ^ T)
-   e3 = e3.assign("x", new Val(false))
+   e3 = e3.assign("x", new Val(false));
    System.out.println(e3);
    // ((F & ((F & y) ^ T)) ^ T)
    ```
@@ -150,7 +148,7 @@ public interface Expression {
 ```
 
 You should write following classes, each of them corresponding to an atomic expression, and each of them should implement the Expression interface.
-* `Val`, `Var` -- representing numbers and variables.
+* `Val`, `Var` -- representing truth values and variables.
 * Unary expressions: `Not`.
 * Binary expressions: `And`, `Or`, `Xor`, `Nand`, `Nor`, `Xnor`.
 
@@ -220,8 +218,8 @@ public interface Expression {
 For example:
 ```java
    Expression e = new Xor(new Var("x"), new Var("y"));
-   System.out.println(e.Nandify());
-   System.out.println(e.Norify());
+   System.out.println(e.nandify());
+   System.out.println(e.norify());
 // should print:
 // ((x ↑ (x ↑ y)) ↑ (y ↑ (x ↑ y)))
 // (((x ↓ x) ↓ (y ↓ y)) ↓ (x ↓ y))
@@ -259,7 +257,7 @@ Example usage:
 Expression e = new Xor(new And(new Var("x"), new Val(false)), new Or(new Var("y"), new Val(false)));
 System.out.println(e);
 // the result is:
-// ((x & x) ^ (y | F))
+// ((x & F) ^ (y | F))
 System.out.println(e.simplify());
 // the result is:
 // (x ^ y)
@@ -286,7 +284,6 @@ You need to support the following simplifications:
 * x ↓ 0 = ~(x)
 * x ↓ x = ~(x)
 * x # x = 1
-* (x) = x
 
 * an expression without variables evaluates to its result. `((T & T) | F) ^ T => F`.
 
@@ -303,7 +300,7 @@ Your code should include at least the following classes, interfaces and abstract
 You should also include a class called `ExpressionsTest` including a `main` method that
 will:
 
-1. Create an expression with at list three variables.
+1. Create an expression with at least three variables.
 2. Print the expression.
 3. Print the value of the expression with an assignment to every variable. 
 4. Print the Nandified version of the expression.
