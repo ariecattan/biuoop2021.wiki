@@ -1,6 +1,5 @@
-Due date: June 3rd, 2020. 23:59.
 
-Responsible TA: Yoav Gilor
+Responsible TA: Reut Asraf
 
 # Block Removal, Lives and Scores
 
@@ -290,9 +289,9 @@ Run a game and verify that the score is being displayed and updated as blocks ar
 
 ## What to submit
 
-For this assignment we will use this [build.xml](https://github.com/kleinay/biuoop2020/wiki/data/ass5/build.xml).
+For this assignment we will use this [build.xml](code/ass5/build.xml).
 
-The `run` target will run the main in the `Ass5Game` class (this class corresponds the `Ass3Game` class from assignment 3).
+The `run` target will run the main in the `Ass5Game` class (this class corresponds to the `Ass3Game` class from assignment 3).
 `Ass5Game` should reside in the default package, namely, directly under `src`. 
 
 You need to submit a file called `ass5.zip` containing:
@@ -326,6 +325,7 @@ you must verify you comply to the checkstyle demands.
 
 ## Clarifications
 These clarifications are for this exercise and all future exercises in Java:
+* When the paddle hits the edges of the screen, it shouldn't disappear.
 * Using graphic packages like java.awt.Graphics is not allowed.
 * Using instanceof and isInstance​(Class, obj) is not allowed.
 * The scale of the gui window should be 600X800.
