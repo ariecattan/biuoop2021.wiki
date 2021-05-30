@@ -308,7 +308,7 @@ To remind you, the structure of the zip file should be:
             * ... 
 
 
-The compilation command is
+Once you are in the ass5 folder,the compilation command is
 ```
 ant complie
 ```
