@@ -301,10 +301,11 @@ You need to submit a file called `ass5.zip` containing:
 To remind you, the structure of the zip file should be:
 
 * ass5.zip
-    * build.xml
-    * src
-        * Ass5Game.java
-        * ... 
+    * ass5
+        * build.xml
+        * src
+            * Ass5Game.java
+            * ... 
 
 
 The compilation command is
