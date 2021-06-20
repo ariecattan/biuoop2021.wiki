@@ -85,7 +85,7 @@ are composed of <np>consonants</np> and <np>voyels</np> .
 
 It's not a linguistic course, so it's OK if you don't understand how NPs are constructed, just treat them as a span of words.
 
-See below a partial list of Hearst patterns that you'll implement. For brevity, we omit the NP tags from the examples 
+There are a lot of Hearst patterns, but you'll implement only a partial list, as described below. For brevity, we omit the NP tags from the examples 
 but they appear in the data (`{}` means optionally): 
 
 
