@@ -124,7 +124,7 @@ To do so, we should use the canonical form for each NPs, which is also called [l
 
   
 The same relation (e.g animal ⟶ dog) can appear using multiple patterns. For each relation, you need to
-count (1) how many times it appears in overall and (2) how many distinct patterns can match the relation.
+count how many times it appears in overall.
 
 
 At the end of the process, group the hyponyms of the same hypernyms (also called co-hyponyms), 
