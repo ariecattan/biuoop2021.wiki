@@ -112,7 +112,11 @@ Here again, the first NP is the hypernym and the NPs after the words "especially
 5. `NP {,} which is {{an example|a kind|a class} of} NP`       
 Here, the first NP is the hyponym and the second in a hypernym. 
 Example: "Object oriented programming, which is an example of a computer science course" 
-
+You should accept the following: (the "," is optionally)
+    - NP {,} which is NP
+    - NP {,} which is an example of NP
+    - NP {,} which is a kind of NP
+    - NP {,} which is a class of NP
 
 
  
