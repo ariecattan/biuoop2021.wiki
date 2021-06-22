@@ -132,7 +132,7 @@ count how many times it appears in overall.
 
 
 At the end of the process, group the hyponyms of the same hypernyms (also called co-hyponyms), 
-ignore hypernyms that have less than 3 hyponyms and save the predicted
+ignore hypernyms that have less than 3 distinct hyponyms and save the predicted
  relations in a file. If a file exists in the path provided as argument, 
   your program will overwrite it, otherwise, you will create a new file at the given path.
 The format of the file should be as follows:
