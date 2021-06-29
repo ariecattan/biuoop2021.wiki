@@ -1,5 +1,5 @@
 Responsible TA: Arie Cattan   
-Due date: 30.6.2021
+Due date: 30.6.2021 23:59 
 
 # Hearst Patterns
 
